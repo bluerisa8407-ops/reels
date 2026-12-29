@@ -11,7 +11,7 @@ rm -rf build; npx remotion bundle src/index.jsx --out-dir build
 npx remotion render build Reel "../videos/$NAME.mp4" --codec=h264 --crf=18 --pixel-format=yuv420p ${BIN:+--browser-executable="$BIN"}
 F="../videos/$NAME.mp4"
 ffmpeg -y -loglevel error -i "$F" -vf "select='not(mod(n-20,75))',scale=360:-1,tile=6x2" -frames:v 1 out/check.png
-S=$(ffprobe -v error -select_streams v -show_entries stream=width,height -of csv=p=0 "$F"); D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
+S=$(ffprobe -v error -select_streams v -show_entries stream=width,height -of csv=p=0 "$F" | tr -d "\n" | sed "s/,$//"); D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
 VOL=$(ffmpeg -hide_banner -i "$F" -af volumedetect -vn -f null - 2>&1 | sed -n 's/.*mean_volume: \(.*\) dB/\1/p')
 echo "size=$S duration=$D mean_volume=$VOL"
 [ "$S" = "1080,1920" ] || { echo "FAIL size"; exit 1; }
