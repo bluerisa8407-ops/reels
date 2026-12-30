@@ -3,7 +3,6 @@
 위에서부터 쓴다. 쓴 주제는 '쓴 주제'로 옮기고 날짜를 적는다. 때가 지난 주제는 지운다. 남은 주제가 5개보다 적으면 새로 찾아 채운다.
 
 ## 남은 주제
-- 우유팩 따로 버리기, 2027-01-01부터 https://www.wikitree.co.kr/articles/1185679
 - 해외직구 개인통관고유부호 만료와 갱신 https://www.wikitree.co.kr/articles/1185679
 - 택배비 4천 원 문자 사기 https://news.nate.com/view/20261213n07031
 - 2027년 최저임금 https://www.juncare.net/p/2027-korea-policy-changes-summary
@@ -24,3 +23,4 @@
 ## 쓴 주제
 - 2026-12-30 잠을 가장 방해하는 것 (videos/2026-12-30-sleep-phone.mp4)
 - 2026-12-31 작심삼일, 정말일까 (videos/2026-12-31-new-year-resolution.mp4) 출처 https://www.pewresearch.org/short-reads/2024/01/29/new-years-resolutions-who-makes-them-and-why/
+- 2026-12-30 저녁 우유팩 따로 버리기 (videos/2026-12-30-milk-carton.mp4) 출처 기후에너지환경부 발표, https://www.idaegu.co.kr/news/articleView.html?idxno=569660 https://www.rapportian.com/news/articleView.html?idxno=244109
